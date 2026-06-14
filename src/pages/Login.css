@@ -1,0 +1,140 @@
+html, body, #root {
+  height: 100%;
+}
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+/* Página centralizada */
+.page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #037023;
+}
+
+/* Card login */
+.login-container {
+  background: #ffffff;
+  padding: 40px;
+  max-width: 400px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+/* Título */
+.login-container h1 {
+  color: #111827;
+  font-size: 26px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+/* Subtítulo */
+.login-container p {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 25px;
+}
+
+/* Labels */
+.login-container label {
+  display: block;
+  text-align: left;
+  font-size: 13px;
+  margin-bottom: 6px;
+  color: #374151;
+}
+
+/* Inputs */
+.login-container input[type="email"],
+.login-container input[type="password"] {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  outline: none;
+  transition: 0.2s;
+}
+
+input {
+  background: #1f2937;
+  color: white;
+}
+
+.login-container input:focus {
+  border-color: #22c55e;
+  box-shadow: 0 0 0 2px rgba(34, 197, 94, 0.2);
+}
+
+.login-container input {
+  background: #ffffff !important;
+  color: #111827 !important;
+}
+
+/* Checkbox */
+.remember {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.remember input {
+  width: 16px;
+  height: 16px;
+}
+
+.remember label {
+  margin: 0;
+  font-size: 13px;
+}
+
+/* Botão */
+.login-container button {
+  width: 100%;
+  padding: 12px;
+  background: #22c55e;
+  border: none;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.login-container button:hover {
+  background: #16a34a;
+}
+
+/* Texto cadastro */
+.signup-text {
+  margin-top: 15px;
+  font-size: 13px;
+}
+
+.signup-text a {
+  color: #22c55e;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.signup-text a:hover {
+  text-decoration: underline;
+}
+
+/* Rodapé */
+.footer-text {
+  margin-top: 20px;
+  font-size: 12px;
+  color: #9ca3af;
+}

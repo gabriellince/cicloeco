@@ -1,0 +1,136 @@
+.dashboard-container {
+  min-height: 100vh;
+  background: #037023;
+  padding: 60px;
+  font-family: "Inter", Arial, sans-serif;
+}
+
+/* HEADER */
+.dashboard-header {
+  max-width: 600px;
+  margin-bottom: 40px;
+}
+
+.tag {
+  font-size: 12px;
+  font-weight: 600;
+  color: #ffffff;
+  letter-spacing: 1px;
+}
+
+.dashboard-header h1 {
+  font-size: 36px;
+  margin: 10px 0;
+  color: #ffffff;
+}
+
+.dashboard-header p {
+  color: #ffffff;
+  line-height: 1.5;
+}
+
+/* CARDS */
+.dashboard-cards {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+/* CARD BASE */
+.card {
+  flex: 1;
+  min-width: 300px;
+  border-radius: 18px;
+  padding: 30px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  transition: 0.3s;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; /* 🔥 chave aqui */
+}
+
+.card:hover {
+  transform: translateY(-6px);
+}
+
+.card-top {
+  display: flex;
+  gap: 15px;
+  align-items: flex-start;
+}
+
+.card-icon {
+  min-width: 50px;
+  height: 50px;
+  background: white;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+}
+
+/* CORES */
+.green {
+  background: #e8f5e9;
+}
+
+.blue {
+  background: #e3f2fd;
+}
+
+/* ÍCONE */
+.card-icon {
+  width: 50px;
+  height: 50px;
+  background: white;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+/* TEXTO */
+.card h2 {
+  margin-bottom: 10px;
+  color: #1a1a1a;
+}
+
+.card p {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 25px;
+}
+
+/* BOTÃO */
+.card button {
+  width: 100%;
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Botão verde */
+.green button {
+  background: #2e7d32;
+  color: white;
+}
+
+.green button:hover {
+  background: #256628;
+}
+
+/* Botão azul */
+.blue button {
+  background: #1976d2;
+  color: white;
+}
+
+.blue button:hover {
+  background: #125aa0;
+}
